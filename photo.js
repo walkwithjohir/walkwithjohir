@@ -1095,7 +1095,9 @@ With every step, something familiar can be found in an unfamiliar place — a ge
       { src: "021.jpg", caption: "Linz, Austria | 2025" },
       { src: "022.jpg", caption: "Linz, Austria | 2025" },
       { src: "023.jpg", caption: "Linz, Austria | 2025" },
-      { src: "024.jpg", caption: "Linz, Austria | 2025" }
+      { src: "024.jpg", caption: "Linz, Austria | 2025" },
+      { src: "025.jpg", caption: "Prague, Czech Republic | 2026" },
+      { src: "026.jpg", caption: "Prague, Czech Republic | 2026" }
     ]
 
 },
