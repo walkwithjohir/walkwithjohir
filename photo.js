@@ -940,7 +940,8 @@ Eternal Grace in Stone is a reflection on faith, endurance, and the quiet power 
         "005.jpg",
         "006.jpg",
         "007.jpg",
-        "008.jpg"
+        "008.jpg",
+        "009.jpg"
     ]
 
 },
